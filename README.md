@@ -99,3 +99,12 @@ This project is licensed under the MIT License - see the LICENSE file for detail
       url={https://arxiv.org/abs/2505.24169}, 
 }
 ```
+```bibtex
+@inproceedings{lin2025ml,
+  title={ML-QLS: Multilevel quantum layout synthesis},
+  author={Lin, Wan-Hsuan and Cong, Jason},
+  booktitle={Proceedings of the 2025 International Symposium on Physical Design},
+  pages={55--63},
+  year={2025}
+}
+```
